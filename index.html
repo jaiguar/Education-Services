@@ -1,0 +1,373 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="LearnHub — a modern education platform with accessible design and smooth experience." />
+  <title>LearnHub • Education Platform</title>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Navbar -->
+  <header class="site-header" id="siteHeader">
+    <nav class="nav" aria-label="Primary">
+      <a class="brand" href="index.html" aria-label="LearnHub Home">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span class="brand-text">LearnHub</span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle"
+        aria-label="Open menu"
+        aria-expanded="false"
+        aria-controls="navLinks">
+        <span class="sr-only">Menu</span>
+        <span class="burger" aria-hidden="true"></span>
+      </button>
+
+      <div class="nav-links" id="navLinks">
+        <a class="nav-link active" href="index.html" aria-current="page">Home</a>
+        <a class="nav-link" href="#courses">Courses</a>
+        <a class="nav-link" href="#jobprep">Job Prep</a>
+        <a class="nav-link" href="#features">Why Us</a>
+        <a class="nav-link" href="privacy.html">Privacy</a>
+        <a class="nav-link" href="terms.html">Terms</a>
+        <a class="nav-link" href="discrimination.html">Discrimination</a>
+      </div>
+
+      <div class="nav-actions">
+        <form class="search" role="search" aria-label="Site search">
+          <label class="sr-only" for="searchInput">Search courses</label>
+          <input id="searchInput" type="search" placeholder="What do you want to learn?"
+                 autocomplete="off" />
+          <button type="submit" class="icon-btn" aria-label="Search">
+            <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M10 18a8 8 0 1 1 5.293-14.01A8 8 0 0 1 10 18Zm11 3-6.2-6.2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </button>
+        </form>
+
+        <a class="btn btn-ghost" href="#courses">Explore</a>
+        <a class="btn btn-primary" href="#courses">Join Free</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- Hero (Coursera-like) -->
+    <section class="hero" aria-label="Hero section">
+      <div class="container hero-grid">
+        <div class="hero-left">
+          <div class="pill" aria-label="Plus plan">
+            <span class="pill-badge">PLUS</span>
+            <span class="pill-text">Upgrade your learning</span>
+          </div>
+
+          <h1 class="hero-title">
+            Achieve your career goals with <span class="grad">LearnHub Plus</span>
+          </h1>
+
+          <p class="hero-sub">
+            Subscribe to build job-ready skills from world-class instructors.
+          </p>
+
+          <p class="price">
+            ₹2,099/month <span class="muted">• cancel anytime</span>
+          </p>
+
+          <div class="hero-cta">
+            <a class="btn btn-primary btn-lg" href="#courses">Start 7-day Free Trial</a>
+            <a class="btn btn-ghost btn-lg" href="#jobprep">Try Job Prep</a>
+          </div>
+
+          <p class="fine">
+            or ₹13,999/year with 14-day money-back guarantee
+          </p>
+        </div>
+
+        <div class="hero-right" aria-hidden="true">
+          <div class="hero-art">
+            <div class="shape s1"></div>
+            <div class="shape s2"></div>
+            <div class="shape s3"></div>
+            <div class="hero-avatar" title="Student">
+              <div class="avatar-head"></div>
+              <div class="avatar-body"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features row (Invest in your career) -->
+    <section class="features" id="features" aria-label="Platform benefits">
+      <div class="container">
+        <h2 class="section-title">Invest in your career</h2>
+
+        <div class="feature-grid">
+          <article class="feature-card reveal">
+            <div class="feature-ico" aria-hidden="true">◎</div>
+            <h3>Explore new skills</h3>
+            <p>Access 10,000+ lessons in AI, business, web dev, and more.</p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-ico" aria-hidden="true">⟡</div>
+            <h3>Earn valuable credentials</h3>
+            <p>Get certificates as you complete courses and level up your resume.</p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-ico" aria-hidden="true">★</div>
+            <h3>Learn from the best</h3>
+            <p>Expert-led learning with a friendly AI coach to guide you.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Job Prep section with carousel (left text + right photos + buttons) -->
+    <section class="jobprep" id="jobprep" aria-label="Job Prep section">
+      <div class="container jobprep-grid">
+        <div class="jobprep-left reveal">
+          <div class="job-pill">
+            <span class="job-pill-ico" aria-hidden="true">ai</span>
+            <span>Job Prep</span>
+          </div>
+
+          <h2 class="job-title">Practice interviews with Free AI Interview Coach</h2>
+          <p class="job-sub">
+            Build confidence with realistic questions, feedback, and role-based prep.
+          </p>
+
+          <a class="btn btn-primary btn-lg" href="#courses">View all Preps</a>
+
+          <ul class="job-points">
+            <li>5-min quick practice</li>
+            <li>Role-based question sets</li>
+            <li>Progress tracking</li>
+          </ul>
+        </div>
+
+        <div class="jobprep-right reveal">
+          <div class="carousel" aria-label="Job Prep cards carousel">
+            <div class="carousel-top">
+              <h3 class="carousel-title">Featured Preps</h3>
+
+              <div class="carousel-controls">
+                <button class="icon-btn" id="prevBtn"
+                  aria-label="Previous cards" aria-controls="carouselTrack">
+                  <span aria-hidden="true">←</span>
+                </button>
+                <button class="icon-btn" id="nextBtn"
+                  aria-label="Next cards" aria-controls="carouselTrack">
+                  <span aria-hidden="true">→</span>
+                </button>
+              </div>
+            </div>
+
+            <p class="sr-only" id="carouselHelp">
+              Use left and right arrow keys to navigate cards.
+            </p>
+
+            <div class="carousel-viewport" tabindex="0" role="group"
+                 aria-describedby="carouselHelp"
+                 aria-label="Scrollable carousel viewport">
+              <div class="carousel-track" id="carouselTrack">
+                <!-- Card 1 -->
+                <article class="prep-card" aria-label="Software Engineer prep card">
+                  <div class="prep-bg bg1" aria-hidden="true"></div>
+                  <div class="prep-content">
+                    <p class="prep-role">Software Engineer</p>
+                    <p class="prep-company">
+                      <span class="badge">T</span> Tesla (mock)
+                    </p>
+                    <button class="btn btn-primary btn-sm">Practice Interview</button>
+                    <p class="prep-meta">5 min AI Interview</p>
+                  </div>
+                </article>
+
+                <!-- Card 2 -->
+                <article class="prep-card" aria-label="Data Scientist prep card">
+                  <div class="prep-bg bg2" aria-hidden="true"></div>
+                  <div class="prep-content">
+                    <p class="prep-role">Data Scientist</p>
+                    <p class="prep-company">
+                      <span class="badge">G</span> GrowthLab (mock)
+                    </p>
+                    <button class="btn btn-primary btn-sm">Practice Interview</button>
+                    <p class="prep-meta">8 min AI Interview</p>
+                  </div>
+                </article>
+
+                <!-- Card 3 -->
+                <article class="prep-card" aria-label="Frontend Developer prep card">
+                  <div class="prep-bg bg3" aria-hidden="true"></div>
+                  <div class="prep-content">
+                    <p class="prep-role">Frontend Developer</p>
+                    <p class="prep-company">
+                      <span class="badge">F</span> FastUI (mock)
+                    </p>
+                    <button class="btn btn-primary btn-sm">Practice Interview</button>
+                    <p class="prep-meta">6 min AI Interview</p>
+                  </div>
+                </article>
+
+                <!-- Card 4 -->
+                <article class="prep-card" aria-label="Product Analyst prep card">
+                  <div class="prep-bg bg4" aria-hidden="true"></div>
+                  <div class="prep-content">
+                    <p class="prep-role">Product Analyst</p>
+                    <p class="prep-company">
+                      <span class="badge">P</span> ProPulse (mock)
+                    </p>
+                    <button class="btn btn-primary btn-sm">Practice Interview</button>
+                    <p class="prep-meta">7 min AI Interview</p>
+                  </div>
+                </article>
+
+              </div>
+            </div>
+
+            <div class="carousel-dots" aria-label="Carousel position">
+              <span class="dot active" aria-hidden="true"></span>
+              <span class="dot" aria-hidden="true"></span>
+              <span class="dot" aria-hidden="true"></span>
+              <span class="dot" aria-hidden="true"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Courses (3x3) -->
+    <section class="courses" id="courses" aria-label="Courses section">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title">Latest Batches (Ongoing)</h2>
+          <p class="section-sub">Pick a track and start learning — beginner friendly, job-focused.</p>
+        </div>
+
+        <div class="courses-grid" id="coursesGrid">
+          <!-- 9 course cards -->
+          <article class="course-card reveal" data-title="Alpha Plus 6.0 C++ DSA">
+            <div class="course-thumb t1" aria-hidden="true">
+              <span class="course-tag">Access for 15 months</span>
+            </div>
+            <h3>ALPHA PLUS 6.0 (C++)</h3>
+            <p>Complete C++ with Data Structures & Algorithms and aptitude.</p>
+            <button class="btn btn-primary" aria-label="Enroll in Alpha Plus 6.0 C++">Enroll</button>
+          </article>
+
+          <article class="course-card reveal" data-title="Alpha Plus Batch 6.0 Java DSA">
+            <div class="course-thumb t2" aria-hidden="true">
+              <span class="course-tag">Access for 15 months</span>
+            </div>
+            <h3>ALPHA PLUS BATCH 6.0</h3>
+            <p>Complete Java + DSA with problem solving and interview prep.</p>
+            <button class="btn btn-primary" aria-label="Enroll in Alpha Plus Batch 6.0 Java">Enroll</button>
+          </article>
+
+          <article class="course-card reveal" data-title="Delta 8.0 Web Development">
+            <div class="course-thumb t3" aria-hidden="true">
+              <span class="course-tag">Access for 24 months</span>
+            </div>
+            <h3>DELTA 8.0</h3>
+            <p>Start your Web Development journey with projects and mentorship.</p>
+            <button class="btn btn-primary" aria-label="Enroll in Delta 8.0 Web Development">Enroll</button>
+          </article>
+
+          <article class="course-card reveal" data-title="React Pro Track">
+            <div class="course-thumb t4" aria-hidden="true">
+              <span class="course-tag">New</span>
+            </div>
+            <h3>REACT PRO TRACK</h3>
+            <p>Build real apps: routing, state, APIs, performance, deployment.</p>
+            <button class="btn btn-primary" aria-label="Enroll in React Pro Track">Enroll</button>
+          </article>
+
+          <article class="course-card reveal" data-title="Python for Data Science">
+            <div class="course-thumb t5" aria-hidden="true">
+              <span class="course-tag">Popular</span>
+            </div>
+            <h3>PYTHON FOR DATA</h3>
+            <p>From basics to pandas, EDA, visualization and mini projects.</p>
+            <button class="btn btn-primary" aria-label="Enroll in Python for Data">Enroll</button>
+          </article>
+
+          <article class="course-card reveal" data-title="UI UX Essentials">
+            <div class="course-thumb t6" aria-hidden="true">
+              <span class="course-tag">Beginner</span>
+            </div>
+            <h3>UI/UX ESSENTIALS</h3>
+            <p>Design systems, accessibility, wireframes, and clean UI flow.</p>
+            <button class="btn btn-primary" aria-label="Enroll in UI UX Essentials">Enroll</button>
+          </article>
+
+          <article class="course-card reveal" data-title="Node Express Backend">
+            <div class="course-thumb t7" aria-hidden="true">
+              <span class="course-tag">Job ready</span>
+            </div>
+            <h3>NODE + EXPRESS</h3>
+            <p>APIs, auth, DB basics, production patterns, and deployment.</p>
+            <button class="btn btn-primary" aria-label="Enroll in Node Express Backend">Enroll</button>
+          </article>
+
+          <article class="course-card reveal" data-title="SQL Mastery">
+            <div class="course-thumb t8" aria-hidden="true">
+              <span class="course-tag">Fast track</span>
+            </div>
+            <h3>SQL MASTERY</h3>
+            <p>Queries, joins, windows, analytics cases, and interview drills.</p>
+            <button class="btn btn-primary" aria-label="Enroll in SQL Mastery">Enroll</button>
+          </article>
+
+          <article class="course-card reveal" data-title="AI Foundations">
+            <div class="course-thumb t9" aria-hidden="true">
+              <span class="course-tag">Trending</span>
+            </div>
+            <h3>AI FOUNDATIONS</h3>
+            <p>Core ML intuition, prompting, tooling, and practical use-cases.</p>
+            <button class="btn btn-primary" aria-label="Enroll in AI Foundations">Enroll</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" aria-label="Footer">
+      <div class="container footer-grid">
+        <div>
+          <div class="footer-brand">
+            <span class="brand-dot" aria-hidden="true"></span>
+            <strong>LearnHub</strong>
+          </div>
+          <p class="muted">
+            Learn smarter. Build faster. Grow your career.
+          </p>
+        </div>
+
+        <nav class="footer-links" aria-label="Footer links">
+          <a href="privacy.html">Privacy</a>
+          <a href="terms.html">Terms</a>
+          <a href="discrimination.html">Discrimination</a>
+          <a href="#courses">Courses</a>
+        </nav>
+
+        <div class="footer-right">
+          <button class="btn btn-ghost" id="backTop" aria-label="Back to top">
+            Back to top ↑
+          </button>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <small class="muted">© <span id="year"></span> LearnHub. All rights reserved.</small>
+      </div>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

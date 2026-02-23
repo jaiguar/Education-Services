@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Terms • LearnHub</title>
+    <style>
+        :root {
+            --bg: #f7fbff;
+            --text: #0b1220;
+            --muted: rgba(11, 18, 32, .7);
+            --border: rgba(11, 18, 32, .12);
+            --primary: #1a73e8;
+            --ring: rgba(26, 115, 232, .35)
+        }
+
+        * {
+            box-sizing: border-box
+        }
+
+        html {
+            scroll-behavior: smooth
+        }
+
+        body {
+            margin: 0;
+            font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial;
+            background: linear-gradient(180deg, var(--bg), #fff);
+            color: var(--text)
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none
+        }
+
+        .wrap {
+            width: min(960px, calc(100% - 40px));
+            margin: 0 auto;
+            padding: 28px 0 44px
+        }
+
+        .top {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            flex-wrap: wrap
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-weight: 900
+        }
+
+        .dot {
+            width: 12px;
+            height: 12px;
+            border-radius: 999px;
+            background: linear-gradient(135deg, var(--primary), #00c2ff);
+            box-shadow: 0 0 0 6px rgba(26, 115, 232, .10)
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 10px 14px;
+            border-radius: 14px;
+            border: 1px solid var(--border);
+            background: #fff;
+            cursor: pointer
+        }
+
+        .btn:focus-visible {
+            outline: none;
+            box-shadow: 0 0 0 4px var(--ring)
+        }
+
+        .card {
+            margin-top: 16px;
+            padding: 18px;
+            border: 1px solid var(--border);
+            border-radius: 18px;
+            background: rgba(255, 255, 255, .85)
+        }
+
+        h1 {
+            margin: 18px 0 8px;
+            font-size: 32px
+        }
+
+        p,
+        li {
+            color: var(--muted);
+            line-height: 1.65
+        }
+
+        code {
+            background: rgba(26, 115, 232, .08);
+            padding: 2px 8px;
+            border-radius: 10px;
+            border: 1px solid rgba(26, 115, 232, .14)
+        }
+    </style>
+</head>
+
+<body>
+    <div class="wrap">
+        <div class="top">
+            <a class="brand" href="index.html"><span class="dot" aria-hidden="true"></span>LearnHub</a>
+            <a class="btn" href="index.html">← Back to Home</a>
+        </div>
+
+        <div class="card">
+            <h1>Terms & Conditions</h1>
+            <p>
+                By using LearnHub, you agree to follow platform rules and use content responsibly.
+            </p>
+
+            <h2>Fair use</h2>
+            <ul>
+                <li>Don’t copy, resell, or redistribute paid content.</li>
+                <li>Don’t misuse the platform or attempt unauthorized access.</li>
+            </ul>
+
+            <h2>Payments</h2>
+            <ul>
+                <li>Plans renew unless cancelled before the renewal date.</li>
+                <li>Refunds follow the policy shown at checkout.</li>
+            </ul>
+
+            <h2>Account safety</h2>
+            <p>
+                Keep your login secure. If something feels sus, reset your password immediately.
+            </p>
+
+            <p>
+                For support: <code>support@learnhub.example</code>
+            </p>
+        </div>
+    </div>
+</body>
+
+</html>

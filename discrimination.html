@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Discrimination Policy • LearnHub</title>
+    <style>
+        :root {
+            --bg: #f7fbff;
+            --text: #0b1220;
+            --muted: rgba(11, 18, 32, .7);
+            --border: rgba(11, 18, 32, .12);
+            --primary: #1a73e8;
+            --ring: rgba(26, 115, 232, .35)
+        }
+
+        * {
+            box-sizing: border-box
+        }
+
+        html {
+            scroll-behavior: smooth
+        }
+
+        body {
+            margin: 0;
+            font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial;
+            background: linear-gradient(180deg, var(--bg), #fff);
+            color: var(--text)
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none
+        }
+
+        .wrap {
+            width: min(960px, calc(100% - 40px));
+            margin: 0 auto;
+            padding: 28px 0 44px
+        }
+
+        .top {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            flex-wrap: wrap
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-weight: 900
+        }
+
+        .dot {
+            width: 12px;
+            height: 12px;
+            border-radius: 999px;
+            background: linear-gradient(135deg, var(--primary), #00c2ff);
+            box-shadow: 0 0 0 6px rgba(26, 115, 232, .10)
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 10px 14px;
+            border-radius: 14px;
+            border: 1px solid var(--border);
+            background: #fff;
+            cursor: pointer
+        }
+
+        .btn:focus-visible {
+            outline: none;
+            box-shadow: 0 0 0 4px var(--ring)
+        }
+
+        .card {
+            margin-top: 16px;
+            padding: 18px;
+            border: 1px solid var(--border);
+            border-radius: 18px;
+            background: rgba(255, 255, 255, .85)
+        }
+
+        h1 {
+            margin: 18px 0 8px;
+            font-size: 32px
+        }
+
+        p,
+        li {
+            color: var(--muted);
+            line-height: 1.65
+        }
+
+        .callout {
+            margin-top: 14px;
+            padding: 14px;
+            border-radius: 16px;
+            border: 1px solid rgba(26, 115, 232, .18);
+            background: rgba(26, 115, 232, .08);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="wrap">
+        <div class="top">
+            <a class="brand" href="index.html"><span class="dot" aria-hidden="true"></span>LearnHub</a>
+            <a class="btn" href="index.html">← Back to Home</a>
+        </div>
+
+        <div class="card">
+            <h1>Anti-Discrimination Policy</h1>
+            <p>
+                LearnHub is a respectful learning space. Discrimination, harassment, or hate-based behavior is not
+                allowed.
+            </p>
+
+            <h2>What’s not allowed</h2>
+            <ul>
+                <li>Harassment, bullying, or hate speech</li>
+                <li>Targeting people for identity-based reasons</li>
+                <li>Threats, doxxing, or intimidation</li>
+            </ul>
+
+            <h2>What happens if someone violates this</h2>
+            <ul>
+                <li>Content removal</li>
+                <li>Account warnings or suspension</li>
+                <li>Permanent ban for severe violations</li>
+            </ul>
+
+            <div class="callout">
+                <strong>Report a problem:</strong>
+                <p style="margin:8px 0 0">
+                    Email: support@learnhub.example — include screenshots and page links if possible.
+                </p>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
